@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CraftsyCo - E-Commerce Platform
 
 A modern, feature-rich e-commerce platform built with Laravel 12, featuring complete CRUD operations, AJAX integration, and comprehensive RESTful APIs.
@@ -702,3 +703,7 @@ For support, email support@craftsyco.com or open an issue in the repository.
 ---
 
 **Built with ❤️ using Laravel**
+=======
+# craftsyco
+Craftsyco website
+>>>>>>> 483f0bd21e6368967486f8bfe64a7192aafd98cf
